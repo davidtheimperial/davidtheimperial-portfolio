@@ -33,6 +33,14 @@ Styling lives in `app/globals.css` (colors are CSS variables at the top, includi
 
 Your hero photo is `public/portrait.png`. Replace that file to change the picture; it is cropped to fit the frame automatically (`object-fit: cover`).
 
+## Design & interactions
+
+- Editorial layout with a warm paper palette, serif display type, and a terracotta accent.
+- Light/dark theme toggle (saved in local storage), live Yangon clock, scroll progress bar.
+- Staggered hero title animation, scroll reveals, pointer-reactive portrait tilt, and a project card spotlight.
+- Animated section marquee, active navigation indicator, and a full-screen mobile menu.
+- All motion respects `prefers-reduced-motion`.
+
 ## Publishing to Netlify
 
 This project is configured for Netlify: `netlify.toml` sets the build command (`npm run build`), publish directory (`.next`), and the official `@netlify/plugin-nextjs` runtime plugin.

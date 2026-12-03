@@ -4,11 +4,9 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="container footer-inner">
-        <span>
-          © {new Date().getFullYear()} {site.name}. All rights reserved.
-        </span>
-        <span>Built with Next.js</span>
-        <a href="#top">Back to top ↑</a>
+        <span>© {new Date().getFullYear()} {site.name}</span>
+        <span className="footer-center">Designed &amp; built with intent</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </div>
     </footer>
   );

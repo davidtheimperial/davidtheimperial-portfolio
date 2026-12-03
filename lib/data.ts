@@ -12,8 +12,8 @@ export const site = {
   studying: "Studying in Yangon",
   email: "davidtheimperial@gmail.com",
   availability: "Open to new opportunities",
-  heroHeadingTop: "Hi, I'm David Van Bawi Dawt Bik.",
-  heroHeadingAccent: "I build things for the web.",
+  heroLines: ["Hi, I'm David", "Van Bawi Dawt Bik."],
+  heroAccent: "I build things for the web.",
   aboutIntro: "A student, an independent developer, and an autodidact learning in public.",
   aboutParagraphs: [
     "I'm a student and an independent developer — an autodidact who learns by building. I spend most of my time writing code in the open, sharing what I make, and getting better one project at a time.",

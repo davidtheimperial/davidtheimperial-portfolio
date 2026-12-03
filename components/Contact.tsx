@@ -7,30 +7,38 @@ export function Contact() {
     <section className="section contact-section" id="contact">
       <div className="container">
         <Reveal>
-          <div className="contact-card">
-            <p className="section-label">03 — Contact</p>
-            <h2>Let&apos;s build something together</h2>
-            <p className="section-subtitle">
-              Have a project in mind, a question, or just want to say hello? My
-              inbox is open.
+          <div className="contact-panel">
+            <div className="contact-head">
+              <span className="section-index section-index-light">03 / Contact</span>
+              <span className="contact-available">
+                <span className="pulse-dot" aria-hidden="true" /> Available to talk
+              </span>
+            </div>
+
+            <h2 className="contact-title">
+              Have an idea?
+              <br />
+              <em>Let&apos;s build it.</em>
+            </h2>
+            <p className="contact-sub">
+              Have a project in mind, a question, or just want to say hello? My inbox is open.
             </p>
-            <a className="email-link" href={`mailto:${site.email}`}>
+
+            <a className="contact-email" href={`mailto:${site.email}`}>
               {site.email}
+              <span className="email-arrow" aria-hidden="true">↗</span>
             </a>
+
             <div className="contact-actions">
-              <a className="btn btn-primary" href={`mailto:${site.email}`}>
-                Send me an email <span aria-hidden="true">→</span>
+              <a className="btn btn-light" href={`mailto:${site.email}`}>
+                Send an email <span aria-hidden="true">→</span>
               </a>
               <CopyEmail email={site.email} />
             </div>
-            <div className="socials" aria-label="Social links">
+
+            <div className="social-row" aria-label="Social links">
               {socials.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
+                <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer">
                   {social.label} <span aria-hidden="true">↗</span>
                 </a>
               ))}
