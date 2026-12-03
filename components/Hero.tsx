@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { site } from "@/lib/data";
 import { LiveClock } from "./LiveClock";
+import { MagneticLink } from "./MagneticLink";
 import { Reveal } from "./Reveal";
 import { TiltCard } from "./TiltCard";
 
@@ -31,9 +32,9 @@ export function Hero() {
             <a className="btn btn-primary" href="#projects">
               Explore my work <span className="btn-arrow" aria-hidden="true">↗</span>
             </a>
-            <a className="btn btn-ghost" href="#contact">
+            <MagneticLink href="#contact" className="btn btn-ghost">
               Say hello <span aria-hidden="true">→</span>
-            </a>
+            </MagneticLink>
           </div>
 
           <div className="hero-meta">

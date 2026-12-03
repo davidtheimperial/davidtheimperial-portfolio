@@ -600,6 +600,59 @@ svg {
   transform: translate(3px, -3px);
 }
 
+.magnetic {
+  --tx: 0px;
+  --ty: 0px;
+  --mx: 50%;
+  --my: 50%;
+  position: relative;
+  overflow: hidden;
+  transform: translate3d(var(--tx), var(--ty), 0);
+  transition: transform 0.4s var(--ease), background 0.3s ease, border-color 0.3s ease,
+    box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.magnetic:hover {
+  transform: translate3d(var(--tx), var(--ty), 0);
+  transition-duration: 0.12s, 0.3s, 0.3s, 0.3s;
+}
+
+.magnetic::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--accent) 22%, transparent),
+    transparent 62%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.magnetic:hover::before {
+  opacity: 1;
+}
+
+.magnetic-label {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.magnetic-label > span {
+  transition: transform 0.3s var(--ease);
+}
+
+.btn.magnetic:hover .magnetic-label > span {
+  transform: translate(4px, -3px);
+}
+
 .hero-meta {
   display: flex;
   align-items: center;
@@ -1678,5 +1731,13 @@ svg {
   .title-line > span {
     opacity: 1;
     transform: none;
+  }
+
+  .magnetic {
+    transform: none !important;
+  }
+
+  .magnetic::before {
+    display: none;
   }
 }
