@@ -50,4 +50,6 @@ This project is configured for Netlify: `netlify.toml` sets the build command (`
 3. Netlify will read `netlify.toml` automatically — no build settings to change.
 4. Click **Deploy site**. Future pushes to the connected branch deploy automatically.
 
+This repository is already linked to the Netlify project, so every push to `main` triggers a production deploy automatically.
+
 You can also use Netlify Drop with a ZIP of the repo, but connecting Git is recommended for automatic updates.
