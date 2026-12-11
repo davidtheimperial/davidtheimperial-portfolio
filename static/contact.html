@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Davidtheimperial's Portfolio</title>
+    <meta name="description" content="Have a project in mind, a question, or just want to say hello? My inbox is open." />
+    <meta property="og:title" content="Contact — Davidtheimperial's Portfolio" />
+    <meta property="og:description" content="Have a project in mind, a question, or just want to say hello? My inbox is open." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.dataset.theme = dark ? "dark" : "light";
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body id="top">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <noscript>
+      <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
+    </noscript>
+
+    <!-- ---------- Header ---------- -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="#top" aria-label="David Van Bawi Dawt Bik, back to top">
+          <span class="brand-mark" aria-hidden="true">D</span>
+          <span class="brand-name">david<span class="brand-dot">.</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="about.html">About</a>
+          <a href="work.html">Work</a>
+          <a href="contact.html" class="is-active" aria-current="page">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
+            <span class="theme-toggle-inner" data-dark="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="sun-icon">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+              </svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="moon-icon">
+                <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+              </svg>
+            </span>
+          </button>
+          <a class="nav-cta" href="contact.html">Let&apos;s talk <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-overlay" aria-hidden="true">
+      <nav class="menu-links" aria-label="Mobile navigation">
+        <a href="about.html"><span class="menu-index">01</span>About<span class="menu-arrow" aria-hidden="true">↗</span></a>
+        <a href="work.html"><span class="menu-index">02</span>Work<span class="menu-arrow" aria-hidden="true">↗</span></a>
+        <a href="contact.html"><span class="menu-index">03</span>Contact<span class="menu-arrow" aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="menu-footer">
+        <span>davidtheimperial@gmail.com</span>
+        <span>Mandalay · Yangon</span>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- ---------- Contact ---------- -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="reveal" style="--reveal-delay: 0ms">
+            <div class="contact-panel">
+              <div class="contact-head">
+                <span class="section-index section-index-light">03 / Contact</span>
+                <span class="contact-available">
+                  <span class="pulse-dot" aria-hidden="true"></span> Available to talk
+                </span>
+              </div>
+
+              <h2 class="contact-title">
+                Have an idea?<br />
+                <em>Let's build it.</em>
+              </h2>
+              <p class="contact-sub">Have a project in mind, a question, or just want to say hello? My inbox is open.</p>
+
+              <a class="contact-email" href="mailto:davidtheimperial@gmail.com">
+                davidtheimperial@gmail.com
+                <span class="email-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <div class="contact-actions">
+                <a class="btn btn-light" href="mailto:davidtheimperial@gmail.com">
+                  Send an email <span aria-hidden="true">→</span>
+                </a>
+                <button class="copy-btn" type="button" id="copy-email" data-email="davidtheimperial@gmail.com" aria-live="polite">
+                  <span class="copy-icon" aria-hidden="true">
+                    <svg class="icon-copy" viewBox="0 0 24 24">
+                      <rect x="8" y="8" width="11" height="11" rx="2" />
+                      <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
+                    </svg>
+                    <svg class="icon-check" viewBox="0 0 24 24" hidden>
+                      <path d="m5 12 4.5 4.5L19 7" />
+                    </svg>
+                  </span>
+                  <span class="copy-label">Copy email</span>
+                </button>
+              </div>
+
+              <div class="social-row" aria-label="Social links">
+                <a href="https://github.com/davidtheimperial" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                <a href="https://x.com/davidteimperial" target="_blank" rel="noopener noreferrer">X <span aria-hidden="true">↗</span></a>
+                <a href="https://www.youtube.com/channel/UCZrd1xTrMji8RDGgO8DUPEw" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+                <a href="https://www.tiktok.com/@davideinzimmerman" target="_blank" rel="noopener noreferrer">TikTok <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ---------- Footer ---------- -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© <span id="year">2026</span> David Van Bawi Dawt Bik</span>
+        <span class="footer-center">Designed &amp; built with intent</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
