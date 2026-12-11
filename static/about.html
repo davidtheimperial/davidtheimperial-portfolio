@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — Davidtheimperial's Portfolio</title>
+    <meta name="description" content="A student, an independent developer, and an autodidact learning in public." />
+    <meta property="og:title" content="About — Davidtheimperial's Portfolio" />
+    <meta property="og:description" content="A student, an independent developer, and an autodidact learning in public." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.dataset.theme = dark ? "dark" : "light";
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body id="top">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <noscript>
+      <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
+    </noscript>
+
+    <!-- ---------- Header ---------- -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="#top" aria-label="David Van Bawi Dawt Bik, back to top">
+          <span class="brand-mark" aria-hidden="true">D</span>
+          <span class="brand-name">david<span class="brand-dot">.</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="about.html" class="is-active" aria-current="page">About</a>
+          <a href="work.html">Work</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
+            <span class="theme-toggle-inner" data-dark="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="sun-icon">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+              </svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="moon-icon">
+                <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+              </svg>
+            </span>
+          </button>
+          <a class="nav-cta" href="contact.html">Let&apos;s talk <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-overlay" aria-hidden="true">
+      <nav class="menu-links" aria-label="Mobile navigation">
+        <a href="about.html"><span class="menu-index">01</span>About<span class="menu-arrow" aria-hidden="true">↗</span></a>
+        <a href="work.html"><span class="menu-index">02</span>Work<span class="menu-arrow" aria-hidden="true">↗</span></a>
+        <a href="contact.html"><span class="menu-index">03</span>Contact<span class="menu-arrow" aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="menu-footer">
+        <span>davidtheimperial@gmail.com</span>
+        <span>Mandalay · Yangon</span>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- ---------- About ---------- -->
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="reveal" style="--reveal-delay: 0ms">
+            <div class="section-head">
+              <span class="section-index">01 / About</span>
+              <h2 class="section-title">A little <em>about me</em></h2>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div class="reveal" style="--reveal-delay: 80ms">
+              <p class="about-lead">A student, an independent developer, and an autodidact learning in public.</p>
+              <div class="about-rule" aria-hidden="true"></div>
+              <p class="about-caption">Student · Builder · Believer</p>
+            </div>
+
+            <div class="reveal" style="--reveal-delay: 140ms">
+              <div class="about-prose">
+                <p>I'm a student and an independent developer — an autodidact who learns by building. I spend most of my time writing code in the open, sharing what I make, and getting better one project at a time.</p>
+                <p>I'm based in Mandalay and currently studying in Yangon, with my focus on open-source work and growing as a developer. I'm always glad to connect with people who care about building useful things, and my faith shapes how I work: with humility, honesty, and a heart to serve.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal" style="--reveal-delay: 80ms">
+            <div class="facts-row">
+              <div class="fact">
+                <span class="fact-index">01</span>
+                <span class="fact-label">Based in</span>
+                <strong class="fact-value">Mandalay</strong>
+                <span class="fact-sub">Myanmar</span>
+              </div>
+              <div class="fact">
+                <span class="fact-index">02</span>
+                <span class="fact-label">Studying in</span>
+                <strong class="fact-value">Yangon</strong>
+                <span class="fact-sub">Currently</span>
+              </div>
+              <div class="fact">
+                <span class="fact-index">03</span>
+                <span class="fact-label">Focus</span>
+                <strong class="fact-value">Open source</strong>
+                <span class="fact-sub">Learning in public</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal" style="--reveal-delay: 0ms">
+            <article class="testimony" aria-labelledby="testimony-heading">
+              <div class="testimony-glow" aria-hidden="true"></div>
+              <div class="testimony-rail" aria-hidden="true">
+                <span>Faith</span>
+                <span class="rail-line"></span>
+                <span>✳</span>
+              </div>
+              <div class="testimony-body">
+                <span class="section-index section-index-light">My story</span>
+                <h3 id="testimony-heading">My Salvation Testimony</h3>
+                <div class="testimony-copy">
+                  <p>For a long time I was confused. I asked questions, I begged for help, and I knocked on doors — because I knew I was lacking, and I knew I was lost.</p>
+                  <p>Then, on Friday the 13th of November — an unlucky day for most people, but the most wonderful one for me — I was answered. I had a personal encounter with Christ.</p>
+                  <p>Since then, my life has turned 90 degrees. I'm learning to reflect Christ in me: in how I think, how I work, and how I treat people. I'm still a student, still learning, but I'm no longer walking on my own.</p>
+                </div>
+                <blockquote class="verse">
+                  <span class="quote-mark" aria-hidden="true">“</span>
+                  <span>For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.</span>
+                  <cite>— Romans 6:23, ESV</cite>
+                </blockquote>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ---------- Footer ---------- -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© <span id="year">2026</span> David Van Bawi Dawt Bik</span>
+        <span class="footer-center">Designed &amp; built with intent</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
